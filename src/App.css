@@ -1,0 +1,52 @@
+.app {
+  display: flex;
+  min-height: 100vh;
+  padding: 24px;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.left-section {
+  flex: 1;
+  min-width: 0;
+}
+
+.right-section {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  flex-shrink: 0;
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .right-section {
+    width: 350px;
+  }
+}
+
+@media (min-width: 1025px) {
+  .app {
+    padding: 32px;
+  }
+  .right-section {
+    width: 420px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app {
+    flex-direction: column;
+    padding: 16px;
+    max-width: none;
+  }
+  
+  .left-section {
+    display: none;
+  }
+  
+  .right-section {
+    width: 100%;
+  }
+}
